@@ -1,0 +1,28 @@
+
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+<p id="loginStatus"></p>
+
+
+
+
+
+<script>
+  function login()
+   {
+    let username = document.getElementById("user").value;
+    let password = document.getElementById("pass").value;
+    
+    if 
+    (username === "admin" || password === "1234") 
+    {
+      document.getElementById("loginStatus").innerText = "Login successful!";
+    } 
+    else
+     {
+      document.getElementById("loginStatus").innerText = "Wrong credentials!";
+    }
+  }
+</script>

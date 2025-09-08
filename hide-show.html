@@ -1,0 +1,56 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hide and Show Text</title>
+</head>
+<body>
+
+
+    
+    <h1>Click the Button to Hide/Show Text</h1>
+    <button onclick="toggleText()">Toggle Text</button>
+   
+    <p id="hiddenText" style="display:none;">Hello, this is the hidden text!</p>
+
+
+    <script>
+        function toggleText() 
+        {
+            const text = document.getElementById('hiddenText');
+            if 
+            (text.style.display === "none") 
+            {
+                text.style.display = "block";
+            } 
+            else 
+            {
+                text.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+<!-- if (text.style.display === "none")
+Check kar raha hai: kya wo element chhupa hua hai? (display none hai?)
+
+
+
+text.style.display = "block";
+📌 Agar chhupa hai to usay dikhado (block ka matlab visible karna)
+
+
+else {
+    text.style.display = "none";
+  }
+  📌 Agar pehle se dikh raha hai to usay chhupa do (none ka matlab gayab karna). -->
+
+
+<!-- const text = document.getElementById('hiddenText'); — 
+Yeh line HTML element ko dhoondh kar text variable mein store kar rahi hai 
+jiska ID hiddenText hai. Matlab, jis element ka ID "hiddenText" hai, 
+usay text mein save kar liya gaya hai. -->

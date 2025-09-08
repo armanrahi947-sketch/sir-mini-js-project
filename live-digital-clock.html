@@ -1,0 +1,21 @@
+<p id="clock"></p>
+
+<script>
+
+    setInterval(() => {
+      const now = new Date();
+      
+      document.getElementById("clock").innerText = now.toLocaleTimeString();
+    }, 1000);
+
+</script>
+
+<!-- setInterval ka matlab hai har 1 second baad ye kaam repeat karo:"
+
+new Date() → abhi ka waqt lo
+
+toLocaleTimeString() → us waqt ko normal time (hh:mm:ss) mein badlo
+
+document.getElementById("clock") → HTML ke us element ko dhoondo jiska ID clock hai
+
+.innerText = ... → us element ke andar current time likh do -->

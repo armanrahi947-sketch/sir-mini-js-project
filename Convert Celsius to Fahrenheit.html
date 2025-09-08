@@ -1,0 +1,11 @@
+<input id="celsius" type="number" placeholder="Celsius">
+<button onclick="convert()">Convert</button>
+<p id="fahrenheit"></p>
+
+<script>
+  function convert() {
+    let c = document.getElementById("celsius").value;
+    let f = (c * 9/5) + 32;
+    document.getElementById("fahrenheit").innerText = f + "°F";
+  }
+</script>

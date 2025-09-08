@@ -1,0 +1,29 @@
+
+
+
+<input id="num" type="number" placeholder="Enter number">
+
+<button onclick="checkEvenOdd()">Check</button>
+
+<p id="output"></p>
+
+
+
+
+<script>
+
+  function checkEvenOdd() 
+  {
+    let number = document.getElementById("num").value;
+    if
+     (number % 2 == 0) 
+     {
+      document.getElementById("output").innerText = "Even";
+    } 
+    else
+     {
+      document.getElementById("output").innerText = "Odd";
+    }
+  }
+  
+</script>

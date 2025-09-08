@@ -1,0 +1,32 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette</title>
+    <style>
+        .color-box {
+            width: 100px;
+            height: 100px;
+            display: inline-block;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Click on a Color!</h1>
+    <div class="color-box" style="background-color: red;" onclick="showColor('Red')"></div>
+    <div class="color-box" style="background-color: blue;" onclick="showColor('Blue')"></div>
+    <div class="color-box" style="background-color: green;" onclick="showColor('Green')"></div>
+    <div class="color-box" style="background-color: yellow;" onclick="showColor('Yellow')"></div>
+    <p id="colorDisplay"></p>
+
+    <script>
+        function showColor(color) {
+            document.getElementById('colorDisplay').innerText = `You clicked: ${color}`;
+        }
+    </script>
+</body>
+</html>

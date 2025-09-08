@@ -1,0 +1,8 @@
+<input type="text" onkeyup="showText(this.value)">
+<p id="liveText"></p>
+
+<script>
+  function showText(value) {
+    document.getElementById("liveText").innerText = value;
+  }
+</script>

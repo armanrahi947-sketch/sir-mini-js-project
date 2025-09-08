@@ -1,0 +1,25 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Movement</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: #3498db;
+            margin: 50px;
+            transition: transform 0.5s;
+        }
+        .box:hover {
+            transform: translateX(200px) rotate(45deg);
+        }
+    </style>
+</head>
+<body>
+    <h1>Hover the Box!</h1>
+    <div class="box"></div>
+</body>
+</html>

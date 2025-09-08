@@ -1,0 +1,18 @@
+<button onclick="checkAge()">Check Age</button>
+<p id="ageOutput"></p>
+
+<script>
+  function checkAge() {
+    
+    let age = 18;
+
+    if (age >= 18)
+     {
+      document.getElementById("ageOutput").innerText = "Adult";
+    } 
+    else
+    {
+      document.getElementById("ageOutput").innerText = "Not Adult";
+    }
+  }
+</script>

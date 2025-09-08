@@ -1,0 +1,14 @@
+<input id="myInput" placeholder="Type something">
+<button onclick="checkEmpty()">Check</button>
+<p id="checkResult"></p>
+
+<script>
+  function checkEmpty() {
+    let val = document.getElementById("myInput").value;
+    if (val === "") {
+      document.getElementById("checkResult").innerText = "Input is empty!";
+    } else {
+      document.getElementById("checkResult").innerText = "You typed: " + val;
+    }
+  }
+</script>

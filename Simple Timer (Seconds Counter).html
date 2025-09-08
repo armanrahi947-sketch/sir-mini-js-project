@@ -1,0 +1,50 @@
+
+<p id="timer">Timer: 0 seconds</p>
+
+<script>
+
+  let sec = 0;
+
+  setInterval(() => {
+    sec++;
+    document.getElementById("timer").innerText = "Timer: " + sec + " seconds";
+  }, 1000);
+
+</script>
+
+
+
+<!-- 2nd method
+
+<p id="timer">Timer: 0 seconds</p>
+
+<script>
+
+  let sec = 0;
+  
+  setInterval(function() {
+    sec++;
+    document.getElementById("timer").innerText = "Timer: " + sec + " seconds";
+  }, 1000);
+
+</script> -->
+
+
+
+<!-- loop se  -->
+
+
+<!-- <p id="timer">Timer: 0 seconds</p>
+
+<script>
+  let sec = 0;
+
+  for (let i = 0; i < 10; i++) {
+    setTimeout(function() {
+      sec++;
+      document.getElementById("timer").innerText = "Timer: " + sec + " seconds";
+    }, i * 1000);  // 1 second delay for each loop iteration
+  }
+</script> -->
+
+

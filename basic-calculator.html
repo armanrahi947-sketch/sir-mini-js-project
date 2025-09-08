@@ -1,0 +1,15 @@
+
+
+<button onclick="calculate()">Do Math</button>
+<p id="calcResult">Click the button for result</p>
+
+<script>
+  function calculate() {
+    let a = 10, b = 2;
+    let result = " | Add: " + (a + b) + 
+                 " | Sub: " + (a - b) + 
+                 " | Mul: " + (a * b) + 
+                 " | Div: " + (a / b);
+    document.getElementById("calcResult").innerText = result;
+  }
+</script>
